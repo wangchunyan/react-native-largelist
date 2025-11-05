@@ -18,3 +18,7 @@ export * from "./ChatExample";
 export * from "./FlatListExample";
 export * from "./LargeListExamples";
 export * from "./BigMediaExample";
+export * from "./VideoBannerExample";
+export * from "./CompleteVideoExample";
+export * from "./SimpleVideoExample";
+export * from "./VideoListExample";
